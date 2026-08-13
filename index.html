@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Local SEO Meta Tags -->
+    <title>Qambar Abdullah Technical Services | General Maintenance & Contracting Dubai</title>
+    <meta name="description" content="Qambar Abdullah Technical Services provides professional technical maintenance, AC repair, plumbing, electrical, and painting services in Al Qusais, Deira, and across Dubai.">
+    <meta name="keywords" content="Technical Services Dubai, Maintenance Services Al Qusais, AC Repair Deira, Plumbing Contracting Dubai, Electrical Services Al Qusais">
+    <meta name="robots" content="index, follow">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Schema.org Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "HomeAndConstructionBusiness",
+      "name": "Qambar Abdullah Technical Services",
+      "url": "https://zainashraf8090-cmd.github.io/qambar-abdullah-technical-services/",
+      "telephone": "+971506785823",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Shed #18, Al Qusais Industrial Area 1",
+        "addressLocality": "Deira",
+        "addressRegion": "Dubai",
+        "addressCountry": "AE"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 25.2859248,
+        "longitude": 55.3832842
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday",
+          "Tuesday",
+          "Wednesday",
+          "Thursday",
+          "Friday",
+          "Saturday",
+          "Sunday"
+        ],
+        "opens": "08:00",
+        "closes": "20:00"
+      },
+      "areaServed": [
+        "Al Qusais",
+        "Deira",
+        "Al Nahda",
+        "Muhaisnah",
+        "Hor Al Anz",
+        "Dubai"
+      ],
+      "sameAs": [
+        "https://www.google.com/maps/place/Qambar+Abdullah+Technical+Services/@25.2859296,55.3807093,17z/data=!3m1!4b1!4m6!3m5!1s0x3e5f5dca6d69ca89:0x340b27367ab5269b!8m2!3d25.2859248!4d55.3832842!16s%2Fg%2F11t5l7dlv6"
+      ]
+    }
+    </script>
+
+    <style>
+        /* ===== Design Tokens ===== */
+        :root {
+            --ink: #10182b;          /* near-black navy */
+            --ink-soft: #1c2b47;     /* panel navy */
+            --steel: #3d4f6b;        /* muted blue-grey */
+            --copper: #e07a2c;       /* industrial copper/amber accent */
+            --copper-dark: #c2621c;
+            --copper-light: #ffb877;
+            --whatsapp: #25D366;
+            --whatsapp-dark: #1da851;
+            --paper: #f6f4ef;        /* warm off-white */
+            --panel: #ffffff;
+            --line: #e6e1d6;
+            --text: #23262b;
+            --muted: #6b7280;
+            --shadow: 0 10px 30px rgba(16, 24, 43, 0.10);
+            --shadow-sm: 0 4px 14px rgba(16, 24, 43, 0.08);
+            --radius: 14px;
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        html { scroll-behavior: smooth; }
+
+        body {
+            font-family: 'Poppins', -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+            color: var(--text);
+            line-height: 1.65;
+            background: var(--paper);
+            padding-bottom: 74px;
+        }
+
+        h1, h2, h3, .logo, .stat-num {
+            font-family: 'Space Grotesk', 'Poppins', sans-serif;
+        }
+
+        a { text-decoration: none; color: inherit; }
+        ul { list-style: none; }
+        img { max-width: 100%; display: block; }
+
+        .container {
+            width: 92%;
+            max-width: 1180px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+
+        /* ===== Header ===== */
+        header {
+            background: var(--panel);
+            border-bottom: 1px solid var(--line);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 0;
+            gap: 16px;
+        }
+
+        .logo-wrap { display: flex; align-items: center; gap: 12px; }
+
+        .logo-mark {
+            width: 44px; height: 44px;
+            border-radius: 10px;
+            background: linear-gradient(145deg, var(--ink) 0%, var(--ink-soft) 100%);
+            display: flex; align-items: center; justify-content: center;
+            color: var(--copper-light);
+            font-weight: 800; font-size: 18px;
+            flex-shrink: 0;
+            border: 1px solid var(--copper-dark);
+        }
+
+        .logo {
+            font-size: 1.15rem;
+            font-weight: 700;
+            color: var(--ink);
+            line-height: 1.25;
+        }
+
+        .logo span {
+            display: block;
+            font-size: 0.68rem;
+            font-weight: 600;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--copper-dark);
+            margin-top: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 28px;
+            align-items: center;
+        }
+
+        .nav-links a:not(.btn) {
+            font-weight: 600;
+            font-size: 0.95rem;
+            color: var(--steel);
+            transition: color 0.2s ease;
+            position: relative;
+        }
+
+        .nav-links a:not(.btn):hover { color: var(--ink); }
+
+        /* ===== Buttons ===== */
+        .btn {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            padding: 13px 26px;
+            font-size: 0.95rem;
+            font-weight: 700;
+            border-radius: 8px;
+            transition: all 0.2s ease;
+            cursor: pointer;
+            gap: 9px;
+            border: 2px solid transparent;
+            white-space: nowrap;
+        }
+
+        .btn-primary {
+            background: var(--copper);
+            color: #fff;
+            box-shadow: 0 6px 16px rgba(224, 122, 44, 0.30);
+        }
+        .btn-primary:hover { background: var(--copper-dark); transform: translateY(-1px); }
+
+        .btn-ghost {
+            background: transparent;
+            border-color: var(--ink);
+            color: var(--ink);
+        }
+        .btn-ghost:hover { background: var(--ink); color: #fff; }
+
+        .btn-whatsapp {
+            background: var(--whatsapp);
+            color: #fff;
+            box-shadow: 0 6px 16px rgba(37, 211, 102, 0.30);
+        }
+        .btn-whatsapp:hover { background: var(--whatsapp-dark); transform: translateY(-1px); }
+
+        /* ===== Hero ===== */
+        .hero {
+            position: relative;
+            background: var(--ink);
+            color: #fff;
+            padding: 90px 0 110px;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: "";
+            position: absolute;
+            inset: 0;
+            background:
+                radial-gradient(circle at 85% 20%, rgba(224,122,44,0.25), transparent 45%),
+                radial-gradient(circle at 10% 90%, rgba(61,79,107,0.35), transparent 50%);
+        }
+
+        .hero::after {
+            content: "";
+            position: absolute;
+            right: -60px; top: -60px;
+            width: 260px; height: 260px;
+            border: 1px solid rgba(255,255,255,0.12);
+            border-radius: 50%;
+        }
+
+        .hero-inner {
+            position: relative;
+            z-index: 2;
+            max-width: 780px;
+        }
+
+        .eyebrow {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: rgba(224,122,44,0.15);
+            border: 1px solid rgba(224,122,44,0.45);
+            color: var(--copper-light);
+            padding: 7px 16px;
+            border-radius: 50px;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            margin-bottom: 22px;
+        }
+
+        .hero h1 {
+            font-size: 2.7rem;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            font-weight: 700;
+            letter-spacing: -0.5px;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 620px;
+            margin-bottom: 34px;
+            color: rgba(255,255,255,0.78);
+        }
+
+        .hero-cta-group {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+            margin-bottom: 50px;
+        }
+
+        .hero-stats {
+            display: flex;
+            gap: 40px;
+            flex-wrap: wrap;
+            border-top: 1px solid rgba(255,255,255,0.15);
+            padding-top: 28px;
+        }
+
+        .stat-num {
+            font-size: 1.7rem;
+            font-weight: 700;
+            color: var(--copper-light);
+        }
+
+        .stat-label {
+            font-size: 0.8rem;
+            color: rgba(255,255,255,0.6);
+            margin-top: 2px;
+        }
+
+        /* ===== Sections ===== */
+        section { padding: 80px 0; }
+
+        .section-title {
+            max-width: 620px;
+            margin: 0 auto 50px;
+            text-align: center;
+        }
+
+        .section-tag {
+            display: inline-block;
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            text-transform: uppercase;
+            color: var(--copper-dark);
+            margin-bottom: 10px;
+        }
+
+        .section-title h2 {
+            font-size: 2.1rem;
+            color: var(--ink);
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+
+        .section-title p { color: var(--muted); font-size: 1.05rem; }
+
+        /* ===== Services ===== */
+        .services { background: var(--panel); }
+
+        .services-list {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 28px;
+        }
+
+        .service-card {
+            background: var(--paper);
+            padding: 32px 28px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-sm);
+            border: 1px solid var(--line);
+            transition: transform 0.25s ease, box-shadow 0.25s ease;
+            position: relative;
+        }
+
+        .service-card:hover {
+            transform: translateY(-5px);
+            box-shadow: var(--shadow);
+            border-color: var(--copper);
+        }
+
+        .service-num {
+            width: 40px; height: 40px;
+            border-radius: 9px;
+            background: var(--ink);
+            color: var(--copper-light);
+            display: flex; align-items: center; justify-content: center;
+            font-weight: 700; font-size: 0.95rem;
+            margin-bottom: 18px;
+        }
+
+        .service-card h3 {
+            font-size: 1.2rem;
+            color: var(--ink);
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+
+        .service-card p {
+            color: var(--muted);
+            margin-bottom: 16px;
+            font-size: 0.95rem;
+        }
+
+        .service-card ul { border-top: 1px dashed var(--line); padding-top: 14px; }
+
+        .service-card ul li {
+            margin-bottom: 9px;
+            font-size: 0.92rem;
+            color: var(--text);
+            padding-right: 4px;
+            position: relative;
+            padding-left: 18px;
+        }
+
+        .service-card ul li::before {
+            content: "▸";
+            position: absolute;
+            left: 0;
+            color: var(--copper);
+            font-weight: 700;
+        }
+
+        /* ===== Contact ===== */
+        .contact-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 32px;
+            align-items: stretch;
+        }
+
+        .contact-info-box {
+            background: var(--ink);
+            color: #fff;
+            padding: 40px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow);
+        }
+
+        .contact-item { margin-bottom: 22px; }
+
+        .contact-item strong {
+            display: block;
+            color: var(--copper-light);
+            font-size: 0.78rem;
+            font-weight: 700;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            margin-bottom: 6px;
+        }
+
+        .contact-item p, .contact-item a {
+            color: rgba(255,255,255,0.85);
+            font-size: 1rem;
+        }
+
+        .contact-cta-buttons {
+            display: flex;
+            gap: 14px;
+            margin-top: 28px;
+            flex-wrap: wrap;
+        }
+
+        .why-box {
+            background: var(--panel);
+            border: 1px solid var(--line);
+            padding: 40px;
+            border-radius: var(--radius);
+            box-shadow: var(--shadow-sm);
+        }
+
+        .why-box h3 {
+            font-size: 1.3rem;
+            color: var(--ink);
+            margin-bottom: 22px;
+            font-weight: 700;
+        }
+
+        .why-item {
+            display: flex;
+            gap: 14px;
+            margin-bottom: 18px;
+            align-items: flex-start;
+        }
+
+        .why-icon {
+            flex-shrink: 0;
+            width: 34px; height: 34px;
+            border-radius: 8px;
+            background: rgba(224,122,44,0.12);
+            color: var(--copper-dark);
+            display: flex; align-items: center; justify-content: center;
+            font-weight: 700;
+            font-size: 0.95rem;
+        }
+
+        .why-item strong { color: var(--ink); }
+        .why-item p { color: var(--muted); font-size: 0.92rem; margin-top: 2px; }
+
+        /* ===== Location ===== */
+        .location { background: var(--panel); }
+
+        .map-wrapper {
+            width: 100%;
+            height: 420px;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+            margin-bottom: 28px;
+            border: 1px solid var(--line);
+        }
+
+        .map-wrapper iframe { width: 100%; height: 100%; border: 0; }
+
+        .location-actions { text-align: center; }
+
+        /* ===== Footer ===== */
+        footer {
+            background: var(--ink);
+            color: rgba(255,255,255,0.6);
+            padding: 28px 0;
+            text-align: center;
+            font-size: 0.88rem;
+        }
+
+        footer strong { color: #fff; }
+
+        /* ===== Mobile Fixed Bar ===== */
+        .mobile-fixed-bar {
+            display: none;
+            position: fixed;
+            bottom: 0; left: 0; width: 100%;
+            background: var(--panel);
+            box-shadow: 0 -4px 18px rgba(0,0,0,0.12);
+            z-index: 9999;
+            padding: 10px 16px;
+            border-top: 1px solid var(--line);
+        }
+
+        .mobile-bar-buttons { display: flex; gap: 10px; width: 100%; }
+        .mobile-bar-buttons .btn { flex: 1; padding: 13px; font-size: 0.9rem; }
+
+        /* ===== Responsive ===== */
+        @media (max-width: 860px) {
+            .contact-grid { grid-template-columns: 1fr; }
+        }
+
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            .hero { padding: 60px 0 80px; }
+            .hero h1 { font-size: 2rem; }
+            .hero p { font-size: 1rem; }
+            .hero-stats { gap: 26px; }
+            .mobile-fixed-bar { display: block; }
+            section { padding: 56px 0; }
+            .contact-info-box, .why-box { padding: 28px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header & Navigation Bar -->
+    <header>
+        <div class="container">
+            <nav>
+                <div class="logo-wrap">
+                    <div class="logo-mark">QA</div>
+                    <div class="logo">Qambar Abdullah<span>Technical Services</span></div>
+                </div>
+                <ul class="nav-links">
+                    <li><a href="#services">Services</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                    <li><a href="#location">Location</a></li>
+                    <li><a href="tel:+971506785823" class="btn btn-primary">Call Now</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container hero-inner">
+            <span class="eyebrow">● Al Qusais Industrial Area 1, Dubai</span>
+            <h1>Trusted Technical Maintenance & Contracting Across Dubai</h1>
+            <p>Reliable AC repair, electrical works, and plumbing contracting for homes, offices, and industrial facilities in Al Qusais, Deira, and neighboring communities.</p>
+            <div class="hero-cta-group">
+                <a href="tel:+971506785823" class="btn btn-primary">📞 Call +971 50 678 5823</a>
+                <a href="https://wa.me/971506785823?text=Hello%20Qambar%20Abdullah%20Technical%20Services,%20I%20would%20like%20to%20inquire%20about%20your%20services." class="btn btn-whatsapp" target="_blank">💬 Chat on WhatsApp</a>
+            </div>
+            <div class="hero-stats">
+                <div><div class="stat-num">3</div><div class="stat-label">Core Service Lines</div></div>
+                <div><div class="stat-num">6+</div><div class="stat-label">Dubai Areas Covered</div></div>
+                <div><div class="stat-num">8AM–8PM</div><div class="stat-label">Open Every Day</div></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-title">
+                <span class="section-tag">What We Do</span>
+                <h2>Our Specialized Technical Services</h2>
+                <p>Full-scope technical maintenance solutions for residential, commercial, and industrial properties.</p>
+            </div>
+            <div class="services-list">
+
+                <div class="service-card">
+                    <div class="service-num">01</div>
+                    <h3>Air Conditioning & Ventilation Maintenance</h3>
+                    <p>Complete cooling and air filtration maintenance to keep your indoor climate clean, quiet, and efficient throughout Dubai's heat.</p>
+                    <ul>
+                        <li><strong>Split & Central AC Repair</strong> in Al Qusais & Deira</li>
+                        <li><strong>AC Duct Cleaning & Sanitization</strong></li>
+                        <li><strong>Freon Gas Top-up & Leak Detection</strong></li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-num">02</div>
+                    <h3>Electrical Fitting & Fixtures Repair</h3>
+                    <p>Safe and certified electrical troubleshooting, rewiring, and fixture replacements for homes, shops, and industrial warehouses.</p>
+                    <ul>
+                        <li><strong>Circuit Breaker & DB Board Repair</strong></li>
+                        <li><strong>Lighting Installation & Power Outage Fixing</strong></li>
+                        <li><strong>Short Circuit Diagnosis</strong> with quick response</li>
+                    </ul>
+                </div>
+
+                <div class="service-card">
+                    <div class="service-num">03</div>
+                    <h3>Plumbing & Sanitary Contracting</h3>
+                    <p>Professional plumbing repairs, pipe fittings, and sanitary installations handled by experienced technicians.</p>
+                    <ul>
+                        <li><strong>Water Leak Detection & Repair</strong></li>
+                        <li><strong>Piping & Drainage Maintenance</strong></li>
+                        <li><strong>Bathroom & Kitchen Sanitary Fixture Setup</strong></li>
+                    </ul>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="section-title">
+                <span class="section-tag">Get In Touch</span>
+                <h2>Contact & Working Hours</h2>
+                <p>Get in touch with our technical team for immediate inquiries or routine maintenance quotes.</p>
+            </div>
+            <div class="contact-grid">
+
+                <div class="contact-info-box">
+                    <div class="contact-item">
+                        <strong>Phone Number</strong>
+                        <p><a href="tel:+971506785823">+971 50 678 5823</a></p>
+                    </div>
+
+                    <div class="contact-item">
+                        <strong>Physical Address</strong>
+                        <p>Shed #18, Al Qusais Industrial Area 1, Al Qusais, Dubai, United Arab Emirates</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <strong>Working Hours</strong>
+                        <p>Monday – Sunday: 8:00 AM – 8:00 PM</p>
+                    </div>
+
+                    <div class="contact-item">
+                        <strong>Primary Service Coverage</strong>
+                        <p>Al Qusais Industrial 1, Deira, Al Nahda, Muhaisnah, Hor Al Anz, and nearby areas across Dubai.</p>
+                    </div>
+
+                    <div class="contact-cta-buttons">
+                        <a href="tel:+971506785823" class="btn btn-primary">📞 Call Now</a>
+                        <a href="https://wa.me/971506785823?text=Hello,%20I%20need%20a%20quote%20for%20technical%20services." class="btn btn-whatsapp" target="_blank">💬 WhatsApp</a>
+                    </div>
+                </div>
+
+                <div class="why-box">
+                    <h3>Why Choose Qambar Abdullah Technical Services?</h3>
+                    <div class="why-item">
+                        <div class="why-icon">👷</div>
+                        <div><strong>Experienced Technicians</strong><p>Skilled crew experienced in heavy machinery and facility maintenance.</p></div>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-icon">💳</div>
+                        <div><strong>Transparent Quotes</strong><p>Clear pricing structure with zero hidden costs.</p></div>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-icon">⚡</div>
+                        <div><strong>Prompt Local Response</strong><p>Based directly in Al Qusais Industrial Area 1 for quick arrival.</p></div>
+                    </div>
+                    <div class="why-item">
+                        <div class="why-icon">🛠️</div>
+                        <div><strong>Comprehensive Solutions</strong><p>From single home repairs to long-term commercial facility contracts.</p></div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Location Section -->
+    <section id="location" class="location">
+        <div class="container">
+            <div class="section-title">
+                <span class="section-tag">Find Us</span>
+                <h2>Our Location in Dubai</h2>
+                <p>Visit our facility in Al Qusais Industrial Area 1 or navigate directly using Google Maps.</p>
+            </div>
+
+            <div class="map-wrapper">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3607.543734880802!2d55.38070927462901!3d25.28592962810238!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f5dca6d69ca89%3A0x340b27367ab5269b!2sQambar%20Abdullah%20Technical%20Services!5e0!3m2!1sen!2s!4v1786592825087!5m2!1sen!2s" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+
+            <div class="location-actions">
+                <a href="https://www.google.com/maps/place/Qambar+Abdullah+Technical+Services/@25.2859296,55.3807093,17z/data=!3m1!4b1!4m6!3m5!1s0x3e5f5dca6d69ca89:0x340b27367ab5269b!8m2!3d25.2859248!4d55.3832842!16s%2Fg%2F11t5l7dlv6" class="btn btn-primary" target="_blank">
+                    📍 Find Us on Google Maps
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p><strong>Qambar Abdullah Technical Services</strong> — General Maintenance & Contracting, Dubai</p>
+            <p style="margin-top:6px;">&copy; 2026 Qambar Abdullah Technical Services. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Mobile Fixed Action Bar -->
+    <div class="mobile-fixed-bar">
+        <div class="mobile-bar-buttons">
+            <a href="tel:+971506785823" class="btn btn-primary">📞 Call Now</a>
+            <a href="https://wa.me/971506785823?text=Hello,%20I%20want%20to%20inquire%20about%20your%20technical%20services." class="btn btn-whatsapp" target="_blank">💬 WhatsApp</a>
+        </div>
+    </div>
+
+</body>
+</html>
